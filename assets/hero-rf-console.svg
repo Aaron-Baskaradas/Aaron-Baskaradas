@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="304" viewBox="0 0 880 304" role="img" aria-label="Aaron Baskaradas — RF, Radar, FPGA and Space Systems">
+  <defs>
+    <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050c14"/>
+      <stop offset="55%" stop-color="#071320"/>
+      <stop offset="100%" stop-color="#061926"/>
+    </linearGradient>
+    <radialGradient id="h-glow" cx="30%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#0090b8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#050c14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h-radar-bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.10"/>
+      <stop offset="70%" stop-color="#005570" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#031018" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="h-spec-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#0089a8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="h-sweep" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="h-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="70%" stop-color="#0099bb" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="h-topbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b1b29"/>
+      <stop offset="100%" stop-color="#081520"/>
+    </linearGradient>
+    <clipPath id="h-scope-clip">
+      <rect x="20" y="44" width="840" height="212" rx="4"/>
+    </clipPath>
+    <clipPath id="h-radar-clip">
+      <circle cx="746" cy="149" r="73"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Instrument Chassis -->
+  <rect x="0.75" y="0.75" width="878.5" height="302.5" rx="14" fill="url(#h-bg)" stroke="#18384e" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="878.5" height="302.5" rx="14" fill="url(#h-glow)"/>
+
+  <!-- Top Telemetry Bezel Bar -->
+  <path d="M 1 14 Q 1 1 14 1 L 866 1 Q 879 1 879 14 L 879 36 L 1 36 Z" fill="url(#h-topbar)"/>
+  <line x1="1" y1="36" x2="879" y2="36" stroke="#163549" stroke-width="1"/>
+  <!-- Corner Screws / Rack Dots -->
+  <circle cx="20" cy="18.5" r="4" fill="#10b981" opacity="0.22">
+    <animate attributeName="opacity" values="0.16;0.42;0.16" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="20" cy="18.5" r="2.2" fill="#10b981">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="32" y="22" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#8ad8e8" letter-spacing="0.8">CARRIER LOCKED</text>
+  <text x="158" y="22" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#4f758b">CF: 1.57542 GHz (L1)   ·   SPAN: 20 MHz   ·   RBW: 10 kHz   ·   MODE: RX / SENSE</text>
+  <rect x="752" y="10" width="108" height="17" rx="4" fill="#0d2534" stroke="#1c4a66" stroke-width="0.9"/>
+  <text x="806" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#00e5ff" text-anchor="middle" letter-spacing="1.0">SASTRA · '27</text>
+
+  <!-- Main Scope Frame -->
+  <rect x="20" y="44" width="840" height="212" rx="4" fill="#040b12" fill-opacity="0.52" stroke="#122e42" stroke-width="1"/>
+
+  <!-- Clipped Scope Graphics -->
+  <g clip-path="url(#h-scope-clip)">
+    <line x1="90.00" y1="44" x2="90.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="160.00" y1="44" x2="160.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="230.00" y1="44" x2="230.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="300.00" y1="44" x2="300.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="370.00" y1="44" x2="370.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="440.00" y1="44" x2="440.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="510.00" y1="44" x2="510.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="580.00" y1="44" x2="580.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="650.00" y1="44" x2="650.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="720.00" y1="44" x2="720.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="790.00" y1="44" x2="790.00" y2="256" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="20" y1="79.33" x2="860" y2="79.33" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="20" y1="114.67" x2="860" y2="114.67" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="20" y1="150.00" x2="860" y2="150.00" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="20" y1="185.33" x2="860" y2="185.33" stroke="#123044" stroke-width="0.7" opacity="0.5"/><line x1="20" y1="220.67" x2="860" y2="220.67" stroke="#123044" stroke-width="0.7" opacity="0.5"/>
+    <text x="548" y="64" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#3f6b84" text-anchor="start">0 dBm</text><text x="548" y="106" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#3f6b84" text-anchor="start">-20</text><text x="548" y="148" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#3f6b84" text-anchor="start">-40</text><text x="548" y="190" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#3f6b84" text-anchor="start">-60</text><text x="548" y="232" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#3f6b84" text-anchor="start">-80</text>
+
+    <!-- Secondary Live Spectrum Ghost -->
+    <path d="M 20.00 244.37 L 23.50 244.29 L 27.00 245.28 L 30.50 246.57 L 34.00 247.32 L 37.50 247.32 L 41.00 247.23 L 44.50 248.04 L 48.00 250.23 L 51.50 251.32 L 55.00 251.32 L 58.50 251.32 L 62.00 251.32 L 65.50 249.98 L 69.00 245.99 L 72.50 243.44 L 76.00 242.86 L 79.50 243.67 L 83.00 244.68 L 86.50 245.06 L 90.00 244.86 L 93.50 244.81 L 97.00 245.63 L 100.50 247.36 L 104.00 249.20 L 107.50 250.08 L 111.00 249.52 L 114.50 248.04 L 118.00 246.92 L 121.50 247.32 L 125.00 249.45 L 128.50 251.32 L 132.00 251.32 L 135.50 251.32 L 139.00 251.32 L 142.50 247.98 L 146.00 244.63 L 149.50 242.55 L 153.00 241.72 L 156.50 241.37 L 160.00 240.71 L 163.50 239.64 L 167.00 238.78 L 170.50 238.91 L 174.00 240.20 L 177.50 241.84 L 181.00 242.44 L 184.50 240.87 L 188.00 237.10 L 191.50 232.26 L 195.00 228.01 L 198.50 225.48 L 202.00 224.65 L 205.50 224.43 L 209.00 223.50 L 212.50 221.23 L 216.00 218.05 L 219.50 215.11 L 223.00 213.43 L 226.50 213.22 L 230.00 213.91 L 233.50 214.70 L 237.00 215.36 L 240.50 216.48 L 244.00 219.09 L 247.50 223.81 L 251.00 230.16 L 254.50 236.65 L 258.00 241.53 L 261.50 243.81 L 265.00 243.81 L 268.50 242.85 L 272.00 242.43 L 275.50 243.22 L 279.00 244.81 L 282.50 246.16 L 286.00 246.45 L 289.50 245.70 L 293.00 244.71 L 296.50 244.36 L 300.00 244.94 L 303.50 245.83 L 307.00 246.06 L 310.50 245.04 L 314.00 243.22 L 317.50 241.88 L 321.00 242.36 L 324.50 245.10 L 328.00 249.28 L 331.50 251.32 L 335.00 251.32 L 338.50 251.32 L 342.00 251.32 L 345.50 251.22 L 349.00 249.70 L 352.50 248.92 L 356.00 248.24 L 359.50 246.95 L 363.00 245.01 L 366.50 243.14 L 370.00 242.39 L 373.50 243.24 L 377.00 245.18 L 380.50 246.92 L 384.00 247.22 L 387.50 245.80 L 391.00 243.55 L 394.50 242.03 L 398.00 242.43 L 401.50 244.85 L 405.00 248.19 L 408.50 250.93 L 412.00 251.32 L 415.50 251.32 L 419.00 250.44 L 422.50 249.43 L 426.00 248.84 L 429.50 248.17 L 433.00 246.68 L 436.50 244.17 L 440.00 241.39 L 443.50 239.65 L 447.00 240.03 L 450.50 242.55 L 454.00 246.04 L 457.50 248.86 L 461.00 249.83 L 464.50 248.98 L 468.00 247.43 L 471.50 246.57 L 475.00 247.15 L 478.50 248.79 L 482.00 250.39 L 485.50 250.85 L 489.00 249.80 L 492.50 247.57 L 496.00 244.67 L 499.50 241.12 L 503.00 236.37 L 506.50 229.90 L 510.00 222.06 L 513.50 214.42 L 517.00 209.25 L 520.50 208.25 L 524.00 211.53 L 527.50 217.48 L 531.00 223.54 L 534.50 227.54 L 538.00 228.63 L 541.50 227.42 L 545.00 225.34 L 548.50 223.59 L 552.00 222.43 L 555.50 221.25 L 559.00 219.24 L 562.50 216.13 L 566.00 212.42 L 569.50 208.91 L 573.00 205.79 L 576.50 202.05 L 580.00 195.68 L 583.50 184.79 L 587.00 169.02 L 590.50 150.37 L 594.00 132.84 L 597.50 120.98 L 601.00 120.00 L 604.50 123.90 L 608.00 136.81 L 611.50 153.01 L 615.00 169.21 L 618.50 183.49 L 622.00 195.18 L 625.50 204.21 L 629.00 210.49 L 632.50 213.90 L 636.00 214.73 L 639.50 214.05 L 643.00 213.45 L 646.50 214.35 L 650.00 217.11 L 653.50 220.79 L 657.00 223.67 L 660.50 224.24 L 664.00 222.04 L 667.50 217.88 L 671.00 213.34 L 674.50 209.95 L 678.00 208.67 L 681.50 209.69 L 685.00 212.79 L 688.50 217.64 L 692.00 223.99 L 695.50 231.42 L 699.00 239.11 L 702.50 245.77 L 706.00 250.01 L 709.50 251.02 L 713.00 249.17 L 716.50 245.95 L 720.00 243.29 L 723.50 242.52 L 727.00 243.69 L 730.50 245.73 L 734.00 247.17 L 737.50 247.19 L 741.00 246.05 L 744.50 244.79 L 748.00 244.41 L 751.50 245.14 L 755.00 246.34 L 758.50 247.12 L 762.00 247.07 L 765.50 246.62 L 769.00 246.78 L 772.50 248.23 L 776.00 250.73 L 779.50 251.32 L 783.00 251.32 L 786.50 251.32 L 790.00 248.08 L 793.50 243.88 L 797.00 240.93 L 800.50 240.06 L 804.00 240.91 L 807.50 242.34 L 811.00 243.33 L 814.50 243.64 L 818.00 243.85 L 821.50 244.76 L 825.00 246.61 L 828.50 248.76 L 832.00 250.15 L 835.50 250.07 L 839.00 248.78 L 842.50 247.43 L 846.00 247.33 L 849.50 248.97 L 853.00 251.32 L 856.50 251.32 L 860.00 251.32" fill="none" stroke="#1b6b88" stroke-width="1" opacity="0.38">
+      <animate attributeName="opacity" values="0.22;0.48;0.22" dur="5.2s" repeatCount="indefinite"/>
+    </path>
+    <!-- Primary Spectrum Area & Trace -->
+    <path d="M 20.00 244.14 L 23.50 241.54 L 27.00 241.04 L 30.50 242.75 L 34.00 245.51 L 37.50 247.57 L 41.00 247.72 L 44.50 246.05 L 48.00 243.85 L 51.50 242.72 L 55.00 243.52 L 58.50 245.90 L 62.00 248.63 L 65.50 250.53 L 69.00 251.04 L 72.50 251.04 L 76.00 251.04 L 79.50 251.04 L 83.00 251.04 L 86.50 251.04 L 90.00 250.52 L 93.50 246.31 L 97.00 241.92 L 100.50 239.17 L 104.00 239.13 L 107.50 241.42 L 111.00 244.53 L 114.50 246.77 L 118.00 247.32 L 121.50 246.62 L 125.00 245.85 L 128.50 246.05 L 132.00 247.30 L 135.50 248.80 L 139.00 249.53 L 142.50 249.12 L 146.00 248.13 L 149.50 247.64 L 153.00 248.29 L 156.50 249.67 L 160.00 250.41 L 163.50 249.04 L 167.00 245.03 L 170.50 239.22 L 174.00 233.45 L 177.50 229.43 L 181.00 227.77 L 184.50 227.74 L 188.00 227.91 L 191.50 227.12 L 195.00 225.23 L 198.50 223.02 L 202.00 221.42 L 205.50 220.72 L 209.00 220.30 L 212.50 219.16 L 216.00 216.81 L 219.50 213.81 L 223.00 211.57 L 226.50 211.45 L 230.00 213.79 L 233.50 217.60 L 237.00 221.11 L 240.50 222.89 L 244.00 222.70 L 247.50 221.63 L 251.00 221.29 L 254.50 222.79 L 258.00 226.06 L 261.50 230.09 L 265.00 233.76 L 268.50 236.64 L 272.00 239.20 L 275.50 242.25 L 279.00 246.07 L 282.50 249.99 L 286.00 251.04 L 289.50 251.04 L 293.00 250.67 L 296.50 247.28 L 300.00 244.55 L 303.50 243.80 L 307.00 245.04 L 310.50 247.05 L 314.00 248.24 L 317.50 247.71 L 321.00 245.79 L 324.50 243.70 L 328.00 242.61 L 331.50 242.86 L 335.00 243.85 L 338.50 244.60 L 342.00 244.68 L 345.50 244.57 L 349.00 245.31 L 352.50 247.66 L 356.00 251.04 L 359.50 251.04 L 363.00 251.04 L 366.50 251.04 L 370.00 251.04 L 373.50 247.12 L 377.00 243.78 L 380.50 242.43 L 384.00 242.70 L 387.50 243.39 L 391.00 243.41 L 394.50 242.56 L 398.00 241.58 L 401.50 241.43 L 405.00 242.47 L 408.50 244.10 L 412.00 245.21 L 415.50 245.01 L 419.00 243.78 L 422.50 242.76 L 426.00 243.34 L 429.50 246.03 L 433.00 250.01 L 436.50 251.04 L 440.00 251.04 L 443.50 251.04 L 447.00 250.31 L 450.50 246.88 L 454.00 244.54 L 457.50 243.60 L 461.00 243.40 L 464.50 243.02 L 468.00 242.17 L 471.50 241.40 L 475.00 241.69 L 478.50 243.53 L 482.00 246.34 L 485.50 248.64 L 489.00 248.85 L 492.50 246.25 L 496.00 241.35 L 499.50 235.50 L 503.00 230.05 L 506.50 225.73 L 510.00 222.54 L 513.50 220.16 L 517.00 218.45 L 520.50 217.56 L 524.00 217.70 L 527.50 218.77 L 531.00 220.10 L 534.50 220.67 L 538.00 219.60 L 541.50 216.81 L 545.00 213.25 L 548.50 210.47 L 552.00 209.73 L 555.50 211.11 L 559.00 213.36 L 562.50 214.60 L 566.00 213.33 L 569.50 209.25 L 573.00 203.09 L 576.50 195.73 L 580.00 187.28 L 583.50 176.85 L 587.00 163.37 L 590.50 147.03 L 594.00 130.13 L 597.50 116.67 L 601.00 110.61 L 604.50 113.77 L 608.00 124.82 L 611.50 140.02 L 615.00 155.21 L 618.50 167.77 L 622.00 177.45 L 625.50 185.58 L 629.00 193.62 L 632.50 201.92 L 636.00 209.60 L 639.50 215.35 L 643.00 218.52 L 646.50 219.60 L 650.00 219.91 L 653.50 220.56 L 657.00 221.70 L 660.50 222.40 L 664.00 221.39 L 667.50 218.06 L 671.00 213.09 L 674.50 208.25 L 678.00 205.45 L 681.50 205.75 L 685.00 208.82 L 688.50 213.32 L 692.00 217.90 L 695.50 222.01 L 699.00 226.11 L 702.50 231.02 L 706.00 237.01 L 709.50 243.33 L 713.00 248.66 L 716.50 251.04 L 720.00 251.04 L 723.50 251.04 L 727.00 251.04 L 730.50 251.04 L 734.00 251.04 L 737.50 250.30 L 741.00 247.59 L 744.50 244.01 L 748.00 240.95 L 751.50 239.79 L 755.00 240.98 L 758.50 243.62 L 762.00 246.01 L 765.50 246.69 L 769.00 245.39 L 772.50 243.14 L 776.00 241.58 L 779.50 241.81 L 783.00 243.80 L 786.50 246.45 L 790.00 248.47 L 793.50 249.29 L 797.00 249.27 L 800.50 249.30 L 804.00 249.91 L 807.50 250.71 L 811.00 250.63 L 814.50 248.71 L 818.00 245.01 L 821.50 240.79 L 825.00 237.88 L 828.50 237.59 L 832.00 239.90 L 835.50 243.46 L 839.00 246.50 L 842.50 247.87 L 846.00 247.68 L 849.50 247.02 L 853.00 247.05 L 856.50 248.15 L 860.00 249.69 L 860.00 254.00 L 20.00 254.00 Z" fill="url(#h-spec-fill)"/>
+    <path d="M 20.00 244.14 L 23.50 241.54 L 27.00 241.04 L 30.50 242.75 L 34.00 245.51 L 37.50 247.57 L 41.00 247.72 L 44.50 246.05 L 48.00 243.85 L 51.50 242.72 L 55.00 243.52 L 58.50 245.90 L 62.00 248.63 L 65.50 250.53 L 69.00 251.04 L 72.50 251.04 L 76.00 251.04 L 79.50 251.04 L 83.00 251.04 L 86.50 251.04 L 90.00 250.52 L 93.50 246.31 L 97.00 241.92 L 100.50 239.17 L 104.00 239.13 L 107.50 241.42 L 111.00 244.53 L 114.50 246.77 L 118.00 247.32 L 121.50 246.62 L 125.00 245.85 L 128.50 246.05 L 132.00 247.30 L 135.50 248.80 L 139.00 249.53 L 142.50 249.12 L 146.00 248.13 L 149.50 247.64 L 153.00 248.29 L 156.50 249.67 L 160.00 250.41 L 163.50 249.04 L 167.00 245.03 L 170.50 239.22 L 174.00 233.45 L 177.50 229.43 L 181.00 227.77 L 184.50 227.74 L 188.00 227.91 L 191.50 227.12 L 195.00 225.23 L 198.50 223.02 L 202.00 221.42 L 205.50 220.72 L 209.00 220.30 L 212.50 219.16 L 216.00 216.81 L 219.50 213.81 L 223.00 211.57 L 226.50 211.45 L 230.00 213.79 L 233.50 217.60 L 237.00 221.11 L 240.50 222.89 L 244.00 222.70 L 247.50 221.63 L 251.00 221.29 L 254.50 222.79 L 258.00 226.06 L 261.50 230.09 L 265.00 233.76 L 268.50 236.64 L 272.00 239.20 L 275.50 242.25 L 279.00 246.07 L 282.50 249.99 L 286.00 251.04 L 289.50 251.04 L 293.00 250.67 L 296.50 247.28 L 300.00 244.55 L 303.50 243.80 L 307.00 245.04 L 310.50 247.05 L 314.00 248.24 L 317.50 247.71 L 321.00 245.79 L 324.50 243.70 L 328.00 242.61 L 331.50 242.86 L 335.00 243.85 L 338.50 244.60 L 342.00 244.68 L 345.50 244.57 L 349.00 245.31 L 352.50 247.66 L 356.00 251.04 L 359.50 251.04 L 363.00 251.04 L 366.50 251.04 L 370.00 251.04 L 373.50 247.12 L 377.00 243.78 L 380.50 242.43 L 384.00 242.70 L 387.50 243.39 L 391.00 243.41 L 394.50 242.56 L 398.00 241.58 L 401.50 241.43 L 405.00 242.47 L 408.50 244.10 L 412.00 245.21 L 415.50 245.01 L 419.00 243.78 L 422.50 242.76 L 426.00 243.34 L 429.50 246.03 L 433.00 250.01 L 436.50 251.04 L 440.00 251.04 L 443.50 251.04 L 447.00 250.31 L 450.50 246.88 L 454.00 244.54 L 457.50 243.60 L 461.00 243.40 L 464.50 243.02 L 468.00 242.17 L 471.50 241.40 L 475.00 241.69 L 478.50 243.53 L 482.00 246.34 L 485.50 248.64 L 489.00 248.85 L 492.50 246.25 L 496.00 241.35 L 499.50 235.50 L 503.00 230.05 L 506.50 225.73 L 510.00 222.54 L 513.50 220.16 L 517.00 218.45 L 520.50 217.56 L 524.00 217.70 L 527.50 218.77 L 531.00 220.10 L 534.50 220.67 L 538.00 219.60 L 541.50 216.81 L 545.00 213.25 L 548.50 210.47 L 552.00 209.73 L 555.50 211.11 L 559.00 213.36 L 562.50 214.60 L 566.00 213.33 L 569.50 209.25 L 573.00 203.09 L 576.50 195.73 L 580.00 187.28 L 583.50 176.85 L 587.00 163.37 L 590.50 147.03 L 594.00 130.13 L 597.50 116.67 L 601.00 110.61 L 604.50 113.77 L 608.00 124.82 L 611.50 140.02 L 615.00 155.21 L 618.50 167.77 L 622.00 177.45 L 625.50 185.58 L 629.00 193.62 L 632.50 201.92 L 636.00 209.60 L 639.50 215.35 L 643.00 218.52 L 646.50 219.60 L 650.00 219.91 L 653.50 220.56 L 657.00 221.70 L 660.50 222.40 L 664.00 221.39 L 667.50 218.06 L 671.00 213.09 L 674.50 208.25 L 678.00 205.45 L 681.50 205.75 L 685.00 208.82 L 688.50 213.32 L 692.00 217.90 L 695.50 222.01 L 699.00 226.11 L 702.50 231.02 L 706.00 237.01 L 709.50 243.33 L 713.00 248.66 L 716.50 251.04 L 720.00 251.04 L 723.50 251.04 L 727.00 251.04 L 730.50 251.04 L 734.00 251.04 L 737.50 250.30 L 741.00 247.59 L 744.50 244.01 L 748.00 240.95 L 751.50 239.79 L 755.00 240.98 L 758.50 243.62 L 762.00 246.01 L 765.50 246.69 L 769.00 245.39 L 772.50 243.14 L 776.00 241.58 L 779.50 241.81 L 783.00 243.80 L 786.50 246.45 L 790.00 248.47 L 793.50 249.29 L 797.00 249.27 L 800.50 249.30 L 804.00 249.91 L 807.50 250.71 L 811.00 250.63 L 814.50 248.71 L 818.00 245.01 L 821.50 240.79 L 825.00 237.88 L 828.50 237.59 L 832.00 239.90 L 835.50 243.46 L 839.00 246.50 L 842.50 247.87 L 846.00 247.68 L 849.50 247.02 L 853.00 247.05 L 856.50 248.15 L 860.00 249.69" fill="none" stroke="#00e5ff" stroke-width="1.35" opacity="0.55">
+      <animate attributeName="opacity" values="0.42;0.74;0.42" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+    <!-- Subtle CW Carrier Ripple -->
+    <path d="M 20.00 240.00 L 27.06 238.65 L 34.12 237.38 L 41.18 236.39 L 48.24 235.85 L 55.29 235.85 L 62.35 236.45 L 69.41 237.58 L 76.47 239.13 L 83.53 240.90 L 90.59 242.64 L 97.65 244.11 L 104.71 245.08 L 111.76 245.39 L 118.82 244.97 L 125.88 243.83 L 132.94 242.10 L 140.00 240.00 L 147.06 237.81 L 154.12 235.83 L 161.18 234.34 L 168.24 233.58 L 175.29 233.69 L 182.35 234.67 L 189.41 236.42 L 196.47 238.73 L 203.53 241.29 L 210.59 243.75 L 217.65 245.78 L 224.71 247.06 L 231.76 247.41 L 238.82 246.75 L 245.88 245.15 L 252.94 242.79 L 260.00 240.00 L 267.06 237.14 L 274.12 234.61 L 281.18 232.77 L 288.24 231.88 L 295.29 232.09 L 302.35 233.38 L 309.41 235.59 L 316.47 238.45 L 323.53 241.56 L 330.59 244.50 L 337.65 246.87 L 344.71 248.33 L 351.76 248.67 L 358.82 247.84 L 365.88 245.92 L 372.94 243.19 L 380.00 240.00 L 387.06 236.79 L 394.12 233.99 L 401.18 231.99 L 408.24 231.08 L 415.29 231.37 L 422.35 232.83 L 429.41 235.26 L 436.47 238.35 L 443.53 241.65 L 450.59 244.74 L 457.65 247.17 L 464.71 248.63 L 471.76 248.92 L 478.82 248.01 L 485.88 246.01 L 492.94 243.21 L 500.00 240.00 L 507.06 236.81 L 514.12 234.08 L 521.18 232.16 L 528.24 231.33 L 535.29 231.67 L 542.35 233.13 L 549.41 235.50 L 556.47 238.44 L 563.53 241.55 L 570.59 244.41 L 577.65 246.62 L 584.71 247.91 L 591.76 248.12 L 598.82 247.23 L 605.88 245.39 L 612.94 242.86 L 620.00 240.00 L 627.06 237.21 L 634.12 234.85 L 641.18 233.25 L 648.24 232.59 L 655.29 232.94 L 662.35 234.22 L 669.41 236.25 L 676.47 238.71 L 683.53 241.27 L 690.59 243.58 L 697.65 245.33 L 704.71 246.31 L 711.76 246.42 L 718.82 245.66 L 725.88 244.17 L 732.94 242.19 L 740.00 240.00 L 747.06 237.90 L 754.12 236.17 L 761.18 235.03 L 768.24 234.61 L 775.29 234.92 L 782.35 235.89 L 789.41 237.36 L 796.47 239.10 L 803.53 240.87 L 810.59 242.42 L 817.65 243.55 L 824.71 244.15 L 831.76 244.15 L 838.82 243.61 L 845.88 242.62 L 852.94 241.35 L 860.00 240.00" fill="none" stroke="#22d3ee" stroke-width="0.9" opacity="0.20">
+      <animateTransform attributeName="transform" type="translate" values="-24 0;0 0;24 0;-24 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Amber VNA/SA Peak Marker M1 -->
+    <g opacity="0.92">
+      <line x1="601.28" y1="119.92" x2="601.28" y2="256" stroke="#f59e0b" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.5"/>
+      <polygon points="601.28,117.92 596.78,109.92 605.78,109.92" fill="#f59e0b"/>
+      <text x="601.28" y="103.92" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" fill="#fbbf24" text-anchor="middle">M1 1.5754 GHz</text>
+    </g>
+
+    <!-- Vertical Scan Sweep Line -->
+    <rect x="20" y="44" width="2" height="212" fill="#00e5ff" opacity="0.18">
+      <animate attributeName="x" values="20;858" dur="9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Right-Side Animated Radar PPI Dish -->
+  <g>
+    <circle cx="746" cy="149" r="77" fill="none" stroke="#183d54" stroke-width="1"/>
+    <circle cx="746" cy="149" r="73" fill="url(#h-radar-bg)" stroke="#1e5370" stroke-width="1.2"/>
+    <circle cx="746" cy="149" r="24.09" fill="none" stroke="#16465f" stroke-width="0.9" stroke-dasharray="2 3"/><circle cx="746" cy="149" r="48.18" fill="none" stroke="#16465f" stroke-width="0.9" stroke-dasharray="2 3"/><circle cx="746" cy="149" r="73.00" fill="none" stroke="#16465f" stroke-width="0.9" />
+    <line x1="746.00" y1="82.00" x2="746.00" y2="76.00" stroke="#246c8a" stroke-width="0.9"/><line x1="764.12" y1="81.39" x2="764.89" y2="78.49" stroke="#246c8a" stroke-width="0.9"/><line x1="781.00" y1="88.38" x2="782.50" y2="85.78" stroke="#246c8a" stroke-width="0.9"/><line x1="793.38" y1="101.62" x2="797.62" y2="97.38" stroke="#246c8a" stroke-width="0.9"/><line x1="806.62" y1="114.00" x2="809.22" y2="112.50" stroke="#246c8a" stroke-width="0.9"/><line x1="813.61" y1="130.88" x2="816.51" y2="130.11" stroke="#246c8a" stroke-width="0.9"/><line x1="813.00" y1="149.00" x2="819.00" y2="149.00" stroke="#246c8a" stroke-width="0.9"/><line x1="813.61" y1="167.12" x2="816.51" y2="167.89" stroke="#246c8a" stroke-width="0.9"/><line x1="806.62" y1="184.00" x2="809.22" y2="185.50" stroke="#246c8a" stroke-width="0.9"/><line x1="793.38" y1="196.38" x2="797.62" y2="200.62" stroke="#246c8a" stroke-width="0.9"/><line x1="781.00" y1="209.62" x2="782.50" y2="212.22" stroke="#246c8a" stroke-width="0.9"/><line x1="764.12" y1="216.61" x2="764.89" y2="219.51" stroke="#246c8a" stroke-width="0.9"/><line x1="746.00" y1="216.00" x2="746.00" y2="222.00" stroke="#246c8a" stroke-width="0.9"/><line x1="727.88" y1="216.61" x2="727.11" y2="219.51" stroke="#246c8a" stroke-width="0.9"/><line x1="711.00" y1="209.62" x2="709.50" y2="212.22" stroke="#246c8a" stroke-width="0.9"/><line x1="698.62" y1="196.38" x2="694.38" y2="200.62" stroke="#246c8a" stroke-width="0.9"/><line x1="685.38" y1="184.00" x2="682.78" y2="185.50" stroke="#246c8a" stroke-width="0.9"/><line x1="678.39" y1="167.12" x2="675.49" y2="167.89" stroke="#246c8a" stroke-width="0.9"/><line x1="679.00" y1="149.00" x2="673.00" y2="149.00" stroke="#246c8a" stroke-width="0.9"/><line x1="678.39" y1="130.88" x2="675.49" y2="130.11" stroke="#246c8a" stroke-width="0.9"/><line x1="685.38" y1="114.00" x2="682.78" y2="112.50" stroke="#246c8a" stroke-width="0.9"/><line x1="698.62" y1="101.62" x2="694.38" y2="97.38" stroke="#246c8a" stroke-width="0.9"/><line x1="711.00" y1="88.38" x2="709.50" y2="85.78" stroke="#246c8a" stroke-width="0.9"/><line x1="727.88" y1="81.39" x2="727.11" y2="78.49" stroke="#246c8a" stroke-width="0.9"/>
+    <line x1="673" y1="149" x2="819" y2="149" stroke="#16465f" stroke-width="0.8"/>
+    <line x1="746" y1="76" x2="746" y2="222" stroke="#16465f" stroke-width="0.8"/>
+
+    <!-- Rotating Sweep Wedge -->
+    <g clip-path="url(#h-radar-clip)">
+      <g>
+        <path d="M 746 149 L 697.15 94.75 A 73 73 0 0 1 746.00 76.00 Z" fill="url(#h-sweep)"/>
+        <line x1="746" y1="149" x2="746" y2="76" stroke="#67e8f9" stroke-width="1.5" opacity="0.88"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 746 149" to="360 746 149" dur="5.6s" repeatCount="indefinite"/>
+      </g>
+      <!-- Pulsing Target Echo Blips -->
+      <circle cx="784" cy="118" r="3.1" fill="#00e5ff">
+        <animate attributeName="opacity" values="0.18;1;0.45;0.18" dur="5.6s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="784" cy="118" r="7" fill="none" stroke="#00e5ff" stroke-width="0.8">
+        <animate attributeName="r" values="3;10;12" dur="5.6s" begin="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.8;0;0" dur="5.6s" begin="0.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="700" cy="168" r="2.6" fill="#f59e0b">
+        <animate attributeName="opacity" values="0.15;0.95;0.35;0.15" dur="5.6s" begin="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="764" cy="197" r="2.2" fill="#10b981">
+        <animate attributeName="opacity" values="0.15;0.9;0.3;0.15" dur="5.6s" begin="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <circle cx="746" cy="149" r="2.4" fill="#67e8f9"/>
+    <!-- Cardinal Labels -->
+    <text x="746" y="68" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#5989a2" text-anchor="middle">000°</text>
+    <text x="746" y="236" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#5989a2" text-anchor="middle">180°</text>
+    <text x="827" y="152" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#5989a2">090°</text>
+    <text x="665" y="152" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#5989a2" text-anchor="end">270°</text>
+  </g>
+
+  <!-- Left Hero Typography Plate (subtle dark backing for crisp readability over scope) -->
+  <rect x="34" y="64" width="504" height="162" rx="8" fill="#050c14" fill-opacity="0.64"/>
+
+  <!-- Eyebrow -->
+  <text x="50" y="90" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#00e5ff" letter-spacing="1.8">// CALLSIGN: @AARON-BASKARADAS</text>
+
+  <!-- Name -->
+  <text x="48" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#edfaff" letter-spacing="1.4">AARON BASKARADAS</text>
+
+  <!-- Accent Rule -->
+  <rect x="50" y="151" width="320" height="2.4" rx="1.2" fill="url(#h-rule)"/>
+
+  <!-- Discipline Subtitle -->
+  <text x="50" y="177" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#a8d8ea" letter-spacing="0.9">RF &amp; MICROWAVE  ·  RADAR DSP  ·  FPGA  ·  SPACE SYSTEMS</text>
+
+  <!-- Signature Quote -->
+  <text x="50" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="10.0" font-style="italic" fill="#6d9ab0">&quot;The universe is already broadcasting. I am just building better receivers.&quot;</text>
+
+  <!-- Corner Brackets inside Scope -->
+  <path d="M 28 58 L 28 52 L 34 52 M 852 58 L 852 52 L 846 52 M 28 242 L 28 248 L 34 248 M 852 242 L 852 248 L 846 248" fill="none" stroke="#00e5ff" stroke-width="1.2" opacity="0.45"/>
+
+  <!-- Bottom Instrument Status Strip -->
+  <line x1="1" y1="266" x2="879" y2="266" stroke="#163549" stroke-width="1"/>
+  <text x="22" y="288" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#7aa6bc">
+    <tspan fill="#00e5ff" font-weight="700">ROLE</tspan>  IEEE AP-S Student Chair   <tspan fill="#285068">|</tspan>   Electronics Club Project Coord.   <tspan fill="#285068">|</tspan>   SASTRA–Keysight RFCoE Researcher
+  </text>
+  <text x="858" y="288" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#10b981" text-anchor="end" font-weight="600">● RX NOMINAL</text>
+</svg>

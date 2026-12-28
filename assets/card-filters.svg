@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="146" viewBox="0 0 432 146" role="img" aria-label="Analog LPF &amp; HPF Circuits — Schematic filter simulations (LPF/HPF.ms14)">
+  <defs>
+    <linearGradient id="cbg-filt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101a"/>
+      <stop offset="100%" stop-color="#081724"/>
+    </linearGradient>
+    <linearGradient id="cstrip-filt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="430.5" height="144.5" rx="11" fill="url(#cbg-filt)" stroke="#17384d" stroke-width="1.2"/>
+  <rect x="12" y="0.75" width="120" height="2" rx="1" fill="url(#cstrip-filt)"/>
+
+  <!-- Card Header Bar -->
+  <circle cx="20" cy="18" r="2.8" fill="#22d3ee">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#22d3ee" letter-spacing="0.8">CH06</text>
+  <text x="80" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" fill="#4f758b">·  ANALOG · EDA</text>
+  <rect x="360" y="10" width="56" height="16" rx="3.5" fill="#0d2230" stroke="#1e4964" stroke-width="0.7"/>
+  <text x="388" y="20.8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#84b3c9" text-anchor="middle" letter-spacing="0.6">PUBLIC</text>
+
+  <line x1="16" y1="32" x2="416" y2="32" stroke="#122e42" stroke-width="0.9"/>
+
+  <!-- Title & Copy -->
+  <text x="18" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#e9f8ff">Analog LPF &amp; HPF Circuits</text>
+  <text x="18" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#8db1c6">Schematic filter simulations (LPF/HPF.ms14)</text>
+  <text x="18" y="92" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.3" fill="#4f7c94">repo: Filters ↗</text>
+
+  <!-- Right-side Mini Instrument Viewport -->
+  <rect x="296" y="42" width="120" height="86" rx="6" fill="#030a11" stroke="#143347" stroke-width="1"/>
+  
+    <line x1="306" y1="101" x2="406" y2="101" stroke="#183f55" stroke-width="0.8"/>
+    <line x1="356" y1="53" x2="356" y2="101" stroke="#183f55" stroke-width="0.7" stroke-dasharray="2 2"/>
+    <path d="M 306.00 57.00 L 307.69 57.00 L 309.39 57.00 L 311.08 57.01 L 312.78 57.01 L 314.47 57.01 L 316.17 57.01 L 317.86 57.02 L 319.56 57.03 L 321.25 57.04 L 322.95 57.05 L 324.64 57.07 L 326.34 57.09 L 328.03 57.13 L 329.73 57.17 L 331.42 57.24 L 333.12 57.32 L 334.81 57.44 L 336.51 57.59 L 338.20 57.81 L 339.90 58.09 L 341.59 58.47 L 343.29 58.97 L 344.98 59.63 L 346.68 60.49 L 348.37 61.57 L 350.07 62.92 L 351.76 64.56 L 353.46 66.49 L 355.15 68.70 L 356.85 71.12 L 358.54 73.70 L 360.24 76.34 L 361.93 78.95 L 363.63 81.47 L 365.32 83.83 L 367.02 86.00 L 368.71 87.97 L 370.41 89.72 L 372.10 91.26 L 373.80 92.61 L 375.49 93.79 L 377.19 94.81 L 378.88 95.69 L 380.58 96.45 L 382.27 97.10 L 383.97 97.66 L 385.66 98.14 L 387.36 98.55 L 389.05 98.91 L 390.75 99.21 L 392.44 99.47 L 394.14 99.69 L 395.83 99.88 L 397.53 100.04 L 399.22 100.18 L 400.92 100.30 L 402.61 100.40 L 404.31 100.49 L 406.00 100.56" fill="none" stroke="#00e5ff" stroke-width="1.5"/>
+    <path d="M 306.00 100.56 L 307.69 100.49 L 309.39 100.40 L 311.08 100.30 L 312.78 100.18 L 314.47 100.04 L 316.17 99.88 L 317.86 99.69 L 319.56 99.47 L 321.25 99.21 L 322.95 98.91 L 324.64 98.55 L 326.34 98.14 L 328.03 97.66 L 329.73 97.10 L 331.42 96.45 L 333.12 95.69 L 334.81 94.81 L 336.51 93.79 L 338.20 92.61 L 339.90 91.26 L 341.59 89.72 L 343.29 87.97 L 344.98 86.00 L 346.68 83.83 L 348.37 81.47 L 350.07 78.95 L 351.76 76.34 L 353.46 73.70 L 355.15 71.12 L 356.85 68.70 L 358.54 66.49 L 360.24 64.56 L 361.93 62.92 L 363.63 61.57 L 365.32 60.49 L 367.02 59.63 L 368.71 58.97 L 370.41 58.47 L 372.10 58.09 L 373.80 57.81 L 375.49 57.59 L 377.19 57.44 L 378.88 57.32 L 380.58 57.24 L 382.27 57.17 L 383.97 57.13 L 385.66 57.09 L 387.36 57.07 L 389.05 57.05 L 390.75 57.04 L 392.44 57.03 L 394.14 57.02 L 395.83 57.01 L 397.53 57.01 L 399.22 57.01 L 400.92 57.01 L 402.61 57.00 L 404.31 57.00 L 406.00 57.00" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+    <circle cx="356" cy="70" r="2.7" fill="#10b981">
+      <animate attributeName="r" values="2.2;3.6;2.2" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="313" y="55" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="6.8" fill="#00e5ff">LPF</text>
+    <text x="387" y="55" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="6.8" fill="#fbbf24">HPF</text>
+    <text x="356" y="121" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.2" fill="#4f7c94" text-anchor="middle">−3 dB CROSSOVER</text>
+    
+
+  <!-- Tags -->
+  <rect x="18" y="110" width="85" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="60.5" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">NI Multisim</text><rect x="109" y="110" width="53" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="135.5" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">Analog</text><rect x="168" y="110" width="60" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="198.0" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">Filters</text>
+</svg>

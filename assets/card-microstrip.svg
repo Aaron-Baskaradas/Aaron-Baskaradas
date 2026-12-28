@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="146" viewBox="0 0 432 146" role="img" aria-label="Microstrip Low-Pass Filter — Distributed-element RF LPF design archive">
+  <defs>
+    <linearGradient id="cbg-ms" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101a"/>
+      <stop offset="100%" stop-color="#081724"/>
+    </linearGradient>
+    <linearGradient id="cstrip-ms" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="430.5" height="144.5" rx="11" fill="url(#cbg-ms)" stroke="#17384d" stroke-width="1.2"/>
+  <rect x="12" y="0.75" width="120" height="2" rx="1" fill="url(#cstrip-ms)"/>
+
+  <!-- Card Header Bar -->
+  <circle cx="20" cy="18" r="2.8" fill="#fbbf24">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#fbbf24" letter-spacing="0.8">CH05</text>
+  <text x="80" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" fill="#4f758b">·  RF · PLANAR</text>
+  <rect x="360" y="10" width="56" height="16" rx="3.5" fill="#0d2230" stroke="#1e4964" stroke-width="0.7"/>
+  <text x="388" y="20.8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#84b3c9" text-anchor="middle" letter-spacing="0.6">PUBLIC</text>
+
+  <line x1="16" y1="32" x2="416" y2="32" stroke="#122e42" stroke-width="0.9"/>
+
+  <!-- Title & Copy -->
+  <text x="18" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#e9f8ff">Microstrip Low-Pass Filter</text>
+  <text x="18" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#8db1c6">Distributed-element RF LPF design archive</text>
+  <text x="18" y="92" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.3" fill="#4f7c94">repo: Microstrip-Filter ↗</text>
+
+  <!-- Right-side Mini Instrument Viewport -->
+  <rect x="296" y="42" width="120" height="86" rx="6" fill="#030a11" stroke="#143347" stroke-width="1"/>
+  
+    <rect x="305" y="54" width="102" height="52" rx="3" fill="#071a14" stroke="#1b4d3e" stroke-width="0.8"/>
+    <!-- Stepped-impedance copper microstrip trace -->
+    <rect x="305" y="77" width="16" height="6" fill="#f59e0b"/>
+    <rect x="321" y="67" width="14" height="26" fill="#f59e0b" opacity="0.92"/>
+    <rect x="335" y="78.5" width="14" height="3" fill="#f59e0b"/>
+    <rect x="349" y="63" width="14" height="34" fill="#fbbf24"/>
+    <rect x="363" y="78.5" width="14" height="3" fill="#f59e0b"/>
+    <rect x="377" y="67" width="14" height="26" fill="#f59e0b" opacity="0.92"/>
+    <rect x="391" y="77" width="16" height="6" fill="#f59e0b"/>
+    <rect x="305" y="54" width="8" height="52" fill="#00e5ff" opacity="0.16">
+      <animate attributeName="x" values="305;399" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="356" y="121" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.2" fill="#4f7c94" text-anchor="middle">STEPPED-Z LPF</text>
+    
+
+  <!-- Tags -->
+  <rect x="18" y="110" width="72" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="54.0" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">RF Design</text><rect x="96" y="110" width="79" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="135.5" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">Microstrip</text><rect x="181" y="110" width="34" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="198.0" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">LPF</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="146" viewBox="0 0 432 146" role="img" aria-label="Hilbert Transform &amp; Monopole — FFT 90° shift &amp; 1 GHz λ/4 MATLAB model">
+  <defs>
+    <linearGradient id="cbg-hilb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101a"/>
+      <stop offset="100%" stop-color="#081724"/>
+    </linearGradient>
+    <linearGradient id="cstrip-hilb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="430.5" height="144.5" rx="11" fill="url(#cbg-hilb)" stroke="#17384d" stroke-width="1.2"/>
+  <rect x="12" y="0.75" width="120" height="2" rx="1" fill="url(#cstrip-hilb)"/>
+
+  <!-- Card Header Bar -->
+  <circle cx="20" cy="18" r="2.8" fill="#f59e0b">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#f59e0b" letter-spacing="0.8">CH03</text>
+  <text x="80" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" fill="#4f758b">·  DSP · ANTENNA</text>
+  <rect x="360" y="10" width="56" height="16" rx="3.5" fill="#0d2230" stroke="#1e4964" stroke-width="0.7"/>
+  <text x="388" y="20.8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#84b3c9" text-anchor="middle" letter-spacing="0.6">PUBLIC</text>
+
+  <line x1="16" y1="32" x2="416" y2="32" stroke="#122e42" stroke-width="0.9"/>
+
+  <!-- Title & Copy -->
+  <text x="18" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#e9f8ff">Hilbert Transform &amp; Monopole</text>
+  <text x="18" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#8db1c6">FFT 90° shift &amp; 1 GHz λ/4 MATLAB model</text>
+  <text x="18" y="92" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.3" fill="#4f7c94">repo: MATLAB-Hilbert-Transform-... ↗</text>
+
+  <!-- Right-side Mini Instrument Viewport -->
+  <rect x="296" y="42" width="120" height="86" rx="6" fill="#030a11" stroke="#143347" stroke-width="1"/>
+  
+    <line x1="304" y1="82" x2="408" y2="82" stroke="#123044" stroke-width="0.8"/>
+    <path d="M 304.00 63.00 L 305.32 63.24 L 306.63 63.95 L 307.95 65.12 L 309.27 66.72 L 310.58 68.70 L 311.90 71.02 L 313.22 73.61 L 314.53 76.42 L 315.85 79.36 L 317.16 82.38 L 318.48 85.38 L 319.80 88.30 L 321.11 91.06 L 322.43 93.59 L 323.75 95.83 L 325.06 97.72 L 326.38 99.21 L 327.70 100.27 L 329.01 100.86 L 330.33 100.98 L 331.65 100.63 L 332.96 99.80 L 334.28 98.52 L 335.59 96.82 L 336.91 94.75 L 338.23 92.36 L 339.54 89.70 L 340.86 86.86 L 342.18 83.89 L 343.49 80.87 L 344.81 77.88 L 346.13 74.99 L 347.44 72.28 L 348.76 69.82 L 350.08 67.66 L 351.39 65.87 L 352.71 64.48 L 354.03 63.54 L 355.34 63.06 L 356.66 63.06 L 357.97 63.54 L 359.29 64.48 L 360.61 65.87 L 361.92 67.66 L 363.24 69.82 L 364.56 72.28 L 365.87 74.99 L 367.19 77.88 L 368.51 80.87 L 369.82 83.89 L 371.14 86.86 L 372.46 89.70 L 373.77 92.36 L 375.09 94.75 L 376.41 96.82 L 377.72 98.52 L 379.04 99.80 L 380.35 100.63 L 381.67 100.98 L 382.99 100.86 L 384.30 100.27 L 385.62 99.21 L 386.94 97.72 L 388.25 95.83 L 389.57 93.59 L 390.89 91.06 L 392.20 88.30 L 393.52 85.38 L 394.84 82.38 L 396.15 79.36 L 397.47 76.42 L 398.78 73.61 L 400.10 71.02 L 401.42 68.70 L 402.73 66.72 L 404.05 65.12 L 405.37 63.95 L 406.68 63.24 L 408.00 63.00" fill="none" stroke="#00e5ff" stroke-width="1.45"/>
+    <path d="M 304.00 82.00 L 305.32 78.99 L 306.63 76.06 L 307.95 73.27 L 309.27 70.71 L 310.58 68.43 L 311.90 66.50 L 313.22 64.95 L 314.53 63.84 L 315.85 63.18 L 317.16 63.00 L 318.48 63.30 L 319.80 64.08 L 321.11 65.30 L 322.43 66.95 L 323.75 68.97 L 325.06 71.33 L 326.38 73.95 L 327.70 76.78 L 329.01 79.74 L 330.33 82.76 L 331.65 85.75 L 332.96 88.66 L 334.28 91.39 L 335.59 93.89 L 336.91 96.09 L 338.23 97.93 L 339.54 99.37 L 340.86 100.37 L 342.18 100.91 L 343.49 100.97 L 344.81 100.55 L 346.13 99.66 L 347.44 98.33 L 348.76 96.58 L 350.08 94.47 L 351.39 92.04 L 352.71 89.36 L 354.03 86.49 L 355.34 83.51 L 356.66 80.49 L 357.97 77.51 L 359.29 74.64 L 360.61 71.96 L 361.92 69.53 L 363.24 67.42 L 364.56 65.67 L 365.87 64.34 L 367.19 63.45 L 368.51 63.03 L 369.82 63.09 L 371.14 63.63 L 372.46 64.63 L 373.77 66.07 L 375.09 67.91 L 376.41 70.11 L 377.72 72.61 L 379.04 75.34 L 380.35 78.25 L 381.67 81.24 L 382.99 84.26 L 384.30 87.22 L 385.62 90.05 L 386.94 92.67 L 388.25 95.03 L 389.57 97.05 L 390.89 98.70 L 392.20 99.92 L 393.52 100.70 L 394.84 101.00 L 396.15 100.82 L 397.47 100.16 L 398.78 99.05 L 400.10 97.50 L 401.42 95.57 L 402.73 93.29 L 404.05 90.73 L 405.37 87.94 L 406.68 85.01 L 408.00 82.00" fill="none" stroke="#f59e0b" stroke-width="1.25" stroke-dasharray="3 2">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <text x="310" y="57" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7" fill="#00e5ff">I</text>
+    <text x="323" y="57" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7" fill="#fbbf24">Q (−90°)</text>
+    <text x="356" y="121" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.2" fill="#4f7c94" text-anchor="middle">FFT · λ/4 @ 1 GHz</text>
+    
+
+  <!-- Tags -->
+  <rect x="18" y="110" width="53" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="44.5" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">MATLAB</text><rect x="77" y="110" width="34" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="94.0" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">FFT</text><rect x="117" y="110" width="60" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="147.0" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">Antenna</text>
+</svg>

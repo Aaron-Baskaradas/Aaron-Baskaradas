@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="38" viewBox="0 0 880 38" role="img" aria-label="PUBLIC TRANSMISSIONS">
+  <defs>
+    <linearGradient id="div-tx-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284a8" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#0284a8" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="9" width="3.5" height="20" rx="1.5" fill="#0284a8"/>
+  <text x="14" y="23.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#0c2233" letter-spacing="1.6">PUBLIC TRANSMISSIONS</text>
+  <text x="876" y="22.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#4e6d82" text-anchor="end" letter-spacing="1.0">06 FEATURED REPOS · CLICK TO INSPECT</text>
+  <line x1="14" y1="33" x2="876" y2="33" stroke="url(#div-tx-l)" stroke-width="1.1"/>
+  <circle cx="0" cy="33" r="2.2" fill="#0284a8" opacity="0.9">
+    <animate attributeName="cx" values="14;876" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>

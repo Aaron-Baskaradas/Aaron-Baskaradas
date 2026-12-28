@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="146" viewBox="0 0 432 146" role="img" aria-label="GNU Radio FM Transmitter — Python flowgraph (fm.py) &amp; GRC · 1 fork">
+  <defs>
+    <linearGradient id="cbg-fm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06101a"/>
+      <stop offset="100%" stop-color="#081724"/>
+    </linearGradient>
+    <linearGradient id="cstrip-fm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="430.5" height="144.5" rx="11" fill="url(#cbg-fm)" stroke="#17384d" stroke-width="1.2"/>
+  <rect x="12" y="0.75" width="120" height="2" rx="1" fill="url(#cstrip-fm)"/>
+
+  <!-- Card Header Bar -->
+  <circle cx="20" cy="18" r="2.8" fill="#00e5ff">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#00e5ff" letter-spacing="0.8">CH01</text>
+  <text x="80" y="21.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="9" fill="#4f758b">·  SDR · TX</text>
+  <rect x="360" y="10" width="56" height="16" rx="3.5" fill="#0d2230" stroke="#1e4964" stroke-width="0.7"/>
+  <text x="388" y="20.8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.8" fill="#84b3c9" text-anchor="middle" letter-spacing="0.6">1 FORK</text>
+
+  <line x1="16" y1="32" x2="416" y2="32" stroke="#122e42" stroke-width="0.9"/>
+
+  <!-- Title & Copy -->
+  <text x="18" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#e9f8ff">GNU Radio FM Transmitter</text>
+  <text x="18" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#8db1c6">Python flowgraph (fm.py) &amp; GRC · 1 fork</text>
+  <text x="18" y="92" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.3" fill="#4f7c94">repo: FM-Transmission-using-GNU-Radio- ↗</text>
+
+  <!-- Right-side Mini Instrument Viewport -->
+  <rect x="296" y="42" width="120" height="86" rx="6" fill="#030a11" stroke="#143347" stroke-width="1"/>
+  
+    <line x1="304" y1="85" x2="408" y2="85" stroke="#123044" stroke-width="0.8"/>
+    <path d="M 304.00 85.00 L 304.95 68.54 L 305.91 63.15 L 306.86 72.30 L 307.82 89.68 L 308.77 103.90 L 309.72 106.21 L 310.68 95.76 L 311.63 79.30 L 312.59 66.32 L 313.54 63.33 L 314.50 70.97 L 315.45 84.72 L 316.40 98.09 L 317.36 105.93 L 318.31 106.18 L 319.27 99.87 L 320.22 89.86 L 321.17 79.34 L 322.13 70.72 L 323.08 65.25 L 324.04 63.08 L 324.99 63.64 L 325.94 66.04 L 326.90 69.39 L 327.85 72.97 L 328.81 76.26 L 329.76 78.96 L 330.72 80.91 L 331.67 82.07 L 332.62 82.40 L 333.58 81.94 L 334.53 80.72 L 335.49 78.78 L 336.44 76.23 L 337.39 73.23 L 338.35 70.04 L 339.30 66.99 L 340.26 64.53 L 341.21 63.15 L 342.17 63.30 L 343.12 65.34 L 344.07 69.38 L 345.03 75.25 L 345.98 82.43 L 346.94 90.09 L 347.89 97.25 L 348.84 102.91 L 349.80 106.27 L 350.75 106.89 L 351.71 104.73 L 352.66 100.22 L 353.61 94.06 L 354.57 87.13 L 355.52 80.29 L 356.48 74.22 L 357.43 69.40 L 358.39 65.99 L 359.34 63.96 L 360.29 63.09 L 361.25 63.08 L 362.20 63.60 L 363.16 64.34 L 364.11 65.04 L 365.06 65.52 L 366.02 65.65 L 366.97 65.41 L 367.93 64.83 L 368.88 64.06 L 369.83 63.33 L 370.79 63.00 L 371.74 63.55 L 372.70 65.52 L 373.65 69.39 L 374.61 75.42 L 375.56 83.40 L 376.51 92.41 L 377.47 100.75 L 378.42 106.13 L 379.38 106.34 L 380.33 100.22 L 381.28 88.70 L 382.24 75.28 L 383.19 65.26 L 384.15 63.57 L 385.10 72.01 L 386.06 87.27 L 387.01 101.68 L 387.96 106.95 L 388.92 99.34 L 389.87 82.81 L 390.83 67.48 L 391.78 63.36 L 392.73 73.51 L 393.69 91.38 L 394.64 104.99 L 395.60 105.14 L 396.55 91.80 L 397.50 74.03 L 398.46 63.54 L 399.41 66.79 L 400.37 81.23 L 401.32 97.69 L 402.28 106.62 L 403.23 103.63 L 404.18 91.19 L 405.14 76.14 L 406.09 65.52 L 407.05 63.28 L 408.00 69.26" fill="none" stroke="#00e5ff" stroke-width="1.5"/>
+    <circle cx="304" cy="85" r="2.2" fill="#fbbf24">
+      <animateMotion dur="3.5s" repeatCount="indefinite" path="M 304.00 85.00 L 304.95 68.54 L 305.91 63.15 L 306.86 72.30 L 307.82 89.68 L 308.77 103.90 L 309.72 106.21 L 310.68 95.76 L 311.63 79.30 L 312.59 66.32 L 313.54 63.33 L 314.50 70.97 L 315.45 84.72 L 316.40 98.09 L 317.36 105.93 L 318.31 106.18 L 319.27 99.87 L 320.22 89.86 L 321.17 79.34 L 322.13 70.72 L 323.08 65.25 L 324.04 63.08 L 324.99 63.64 L 325.94 66.04 L 326.90 69.39 L 327.85 72.97 L 328.81 76.26 L 329.76 78.96 L 330.72 80.91 L 331.67 82.07 L 332.62 82.40 L 333.58 81.94 L 334.53 80.72 L 335.49 78.78 L 336.44 76.23 L 337.39 73.23 L 338.35 70.04 L 339.30 66.99 L 340.26 64.53 L 341.21 63.15 L 342.17 63.30 L 343.12 65.34 L 344.07 69.38 L 345.03 75.25 L 345.98 82.43 L 346.94 90.09 L 347.89 97.25 L 348.84 102.91 L 349.80 106.27 L 350.75 106.89 L 351.71 104.73 L 352.66 100.22 L 353.61 94.06 L 354.57 87.13 L 355.52 80.29 L 356.48 74.22 L 357.43 69.40 L 358.39 65.99 L 359.34 63.96 L 360.29 63.09 L 361.25 63.08 L 362.20 63.60 L 363.16 64.34 L 364.11 65.04 L 365.06 65.52 L 366.02 65.65 L 366.97 65.41 L 367.93 64.83 L 368.88 64.06 L 369.83 63.33 L 370.79 63.00 L 371.74 63.55 L 372.70 65.52 L 373.65 69.39 L 374.61 75.42 L 375.56 83.40 L 376.51 92.41 L 377.47 100.75 L 378.42 106.13 L 379.38 106.34 L 380.33 100.22 L 381.28 88.70 L 382.24 75.28 L 383.19 65.26 L 384.15 63.57 L 385.10 72.01 L 386.06 87.27 L 387.01 101.68 L 387.96 106.95 L 388.92 99.34 L 389.87 82.81 L 390.83 67.48 L 391.78 63.36 L 392.73 73.51 L 393.69 91.38 L 394.64 104.99 L 395.60 105.14 L 396.55 91.80 L 397.50 74.03 L 398.46 63.54 L 399.41 66.79 L 400.37 81.23 L 401.32 97.69 L 402.28 106.62 L 403.23 103.63 L 404.18 91.19 L 405.14 76.14 L 406.09 65.52 L 407.05 63.28 L 408.00 69.26"/>
+    </circle>
+    <text x="356" y="121" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="7.2" fill="#4f7c94" text-anchor="middle">WBFM · UHD TX</text>
+    
+
+  <!-- Tags -->
+  <rect x="18" y="110" width="53" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="44.5" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">Python</text><rect x="77" y="110" width="72" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="113.0" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">GNU Radio</text><rect x="155" y="110" width="34" height="19" rx="4" fill="#0c2030" stroke="#1c445d" stroke-width="0.8"/><text x="172.0" y="122.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace" font-size="8.7" fill="#9ed4e8" text-anchor="middle">UHD</text>
+</svg>

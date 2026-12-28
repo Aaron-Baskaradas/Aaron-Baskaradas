@@ -1,61 +1,100 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:031018,50:003d4d,100:00c2d1&height=200&section=header&text=AARON%20BASKARADAS&fontSize=38&fontColor=e6fbff&fontAlignY=36&desc=ECE%20%7C%20RF%20%7C%20RADAR%20%7C%20FPGA%20%7C%20SPACE%20SYSTEMS&descAlignY=58&descSize=16&animation=twinkling" alt="Aaron Baskaradas header" />
-</div>
 
-<div align="center">
+<a href="https://github.com/Aaron-Baskaradas">
+  <img src="./assets/hero-rf-console.svg" width="100%" alt="Aaron Baskaradas — RF, Radar, FPGA and Space Systems Console" />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Carrier+acquired.+Decoding+the+spectrum.;RF+engineering+%7C+RADAR+%7C+remote+sensing;FPGA+signal+processing+for+Collision+Avoidance;Building+hardware+that+listens+to+the+sky.)](https://github.com/Aaron-Baskaradas)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=3500&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=The+Universe+is+already+broadcasting+.+I+am+just+building+better+receivers.)](https://github.com/Aaron-Baskaradas)
+<br />
+<br />
 
-![SASTRA ECE](https://img.shields.io/badge/SASTRA-ECE%20%2727-00E5FF?style=for-the-badge&labelColor=0d1117)
-![IEEE AP-S](https://img.shields.io/badge/IEEE-AP--S%20Student%20Chairperson-0066FF?style=for-the-badge&labelColor=0d1117)
-![Focus](https://img.shields.io/badge/Focus-Radar%20%26%20Satcom-7B2CBF?style=for-the-badge&labelColor=0d1117)
-![Profile views](https://komarev.com/ghpvc/?username=Aaron-Baskaradas&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS)
+[![SASTRA ECE](https://img.shields.io/badge/SASTRA-ECE%20%2727-00E5FF?style=flat-square&labelColor=08131f)](https://github.com/Aaron-Baskaradas)
+[![IEEE AP-S](https://img.shields.io/badge/IEEE%20AP--S-Chair-2563EB?style=flat-square&labelColor=08131f)](https://github.com/Aaron-Baskaradas)
+[![RFCoE](https://img.shields.io/badge/Keysight-RFCoE-F59E0B?style=flat-square&labelColor=08131f)](https://github.com/Aaron-Baskaradas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=08131f)](https://www.linkedin.com/in/aaron-baskaradas/)
+[![Email](https://img.shields.io/badge/Email-Contact-10B981?style=flat-square&logo=gmail&logoColor=white&labelColor=08131f)](mailto:aaronbaskaradas@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=Aaron-Baskaradas&style=flat-square&color=00E5FF&labelColor=08131f&label=VIEWS)](https://github.com/Aaron-Baskaradas)
 
 </div>
 
 <br />
 
-> RF engineering, radar signal processing, FPGA systems, and space technology.
-
-I am an Electronics and Communication Engineering undergraduate at **SASTRA Deemed University**, interested in building systems that transmit, receive, and interpret noisy physical environments. My work spans **microwave and antenna design**, **ground penetrating radar**, **remote sensing**, **embedded systems**, and **FPGA-based machine learning**.
-
-I am especially interested in planetary exploration, Earth observation, satellite sensing, and hardware that can eventually operate beyond the lab.
-
-## Current transmission
-
-```vhdl
-entity aaron is
-  port (
-    role      : Final Year ECE Student;
-    focus     : in  RF_System_Design;
-    Positions    : IEEE_APS-Student_Chairperson,
-                   The_Electronics_Club_SASTRA-Project_Coordinator;
-                   SASTRA-Keysight_RFCoE-Undergraduate_Student_Researcher
-    exploring : RF_and_Space_Technology
-  );
-end entity;
-```
-## Technical toolkit
-
-| Area | Tools and technologies |
-| --- | --- |
-| RF design | Filters, power dividers, antennas |
-| Embedded systems | Arduino UNO, STM32, ESP32, Terasic DE10-Lite |
-| EDA and simulation | Keysight ADS, Keysight EMPro, Keysight SystemVue, MATLAB, NI Multisim, LTspice, CopperCAM, GNU Radio, Gazebo, Altium Designer, KiCad, Intel Quartus |
-| Test and measurement | Digital oscilloscopes, arbitrary waveform generators, vector signal generators, microwave signal analyzers, network analyzers, spectrum analyzers |
-
-## Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Aaron-Baskaradas)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaron-baskaradas/)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aaronbaskaradas@gmail.com)
+> **Carrier acquired. Decoding the spectrum.** — Final-year Electronics & Communication Engineering undergraduate at **SASTRA Deemed University**, building hardware and signal-processing pipelines that transmit, receive, and interpret noisy physical environments across **microwave & antenna design**, **ground-penetrating radar**, **remote sensing**, **embedded systems**, and **FPGA-based machine learning**.
 
 <br />
+
+<div align="center">
+  <img src="./assets/station-identity.svg" width="100%" alt="VHDL station dossier and quarter-wave monopole E-plane radiation pattern" />
+</div>
+
+<br />
+
+I am especially drawn to **planetary exploration**, **Earth observation**, **satellite sensing**, and RF hardware engineered to operate reliably beyond the lab.
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-transmissions-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-transmissions-light.svg" />
+    <img src="./assets/divider-transmissions-dark.svg" width="100%" alt="Public Transmissions" />
+  </picture>
+</div>
+
+<p align="center">
+  <a href="https://github.com/Aaron-Baskaradas/FM-Transmission-using-GNU-Radio-">
+    <img src="./assets/card-gnuradio-fm.svg" width="49%" alt="GNU Radio FM Transmitter" />
+  </a>
+  <a href="https://github.com/Aaron-Baskaradas/MATLAB-Simulink-FM-Transmitter">
+    <img src="./assets/card-simulink-fm.svg" width="49%" alt="MATLAB Simulink ADALM-Pluto FM Transmitter" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Aaron-Baskaradas/MATLAB-Hilbert-Transform-for-Analog-Signals">
+    <img src="./assets/card-hilbert-matlab.svg" width="49%" alt="MATLAB Hilbert Transform and 1 GHz Monopole Antenna" />
+  </a>
+  <a href="https://github.com/Aaron-Baskaradas/SystemVue-GNSS-L1-Transmitter">
+    <img src="./assets/card-gnss-l1.svg" width="49%" alt="Keysight SystemVue GNSS L1 Transmitter (fork)" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Aaron-Baskaradas/Microstrip-Filter">
+    <img src="./assets/card-microstrip.svg" width="49%" alt="Microstrip Low-Pass Filter" />
+  </a>
+  <a href="https://github.com/Aaron-Baskaradas/Filters">
+    <img src="./assets/card-filters.svg" width="49%" alt="Analog LPF and HPF Multisim Simulations" />
+  </a>
+</p>
+
+<details>
+<summary><b>▸ More public repositories</b> (analog circuits &amp; web)</summary>
+
+<br />
+
+| Repository | Stack | Notes |
+| :--- | :--- | :--- |
+| **[AM-Modulator](https://github.com/Aaron-Baskaradas/AM-Modulator)** | NI Multisim | Collector-modulated AM transmitter schematic (`Collector Modulator.ms14`) |
+| **[QT](https://github.com/Aaron-Baskaradas/QT)** | Next.js · TypeScript | Corporate landing page for Quartodonda Technologies ([live preview](https://qt-topaz.vercel.app)) |
+
+</details>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-bench-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-bench-light.svg" />
+    <img src="./assets/divider-bench-dark.svg" width="100%" alt="Hardware Bench and Technical Toolkit" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c2d1,50:003d4d,100:031018&height=120&section=footer" alt="footer" />
+  <img src="./assets/bench-matrix.svg" width="100%" alt="4-slot PXI hardware bench and technical toolkit matrix" />
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/Aaron-Baskaradas">
+    <img src="./assets/footer-waveform.svg" width="100%" alt="End of transmission — 73 — Aaron Baskaradas" />
+  </a>
 </div>
